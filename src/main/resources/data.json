@@ -1,0 +1,324 @@
+{
+  "products": [
+    {
+      "id": "dark-side-moon",
+      "name": "Pink Floyd - The Dark Side of the Moon",
+      "description": "Edicion en vinilo de 180 gramos de uno de los discos mas influyentes del rock progresivo. Ideal para coleccionistas que buscan una version remasterizada con gran nivel de detalle y arte clasico de portada.",
+      "price": 42000,
+      "image": "/img/vinilos/rock/dark-side-main.jpg",
+      "images": [
+        "/img/vinilos/rock/dark-side-main.jpg",
+        "/img/vinilos/rock/dark-side-back.jpg"
+      ],
+      "stock": 14,
+      "category": "Rock",
+      "quantity": 1,
+      "colores": [
+        "Negro 180g",
+        "Rojo marmolado"
+      ],
+      "tags": [
+        "Vinilos",
+        "Rock",
+        "Pink Floyd",
+        "Prog"
+      ]
+    },
+    {
+      "id": "zeppelin-iv",
+      "name": "Led Zeppelin - IV",
+      "description": "Album esencial del hard rock en una edicion especial para batea. Incluye funda interior ilustrada y una mezcla de prensado clasico con gran presencia de graves.",
+      "price": 39000,
+      "image": "/img/vinilos/rock/zeppelin-iv-main.jpg",
+      "images": [
+        "/img/vinilos/rock/zeppelin-iv-main.jpg",
+        "/img/vinilos/rock/zeppelin-iv-back.jpg"
+      ],
+      "stock": 10,
+      "category": "Rock",
+      "quantity": 1,
+      "colores": [
+        "Negro 180g",
+        "Dorado"
+      ],
+      "tags": [
+        "Vinilos",
+        "Rock",
+        "Led Zeppelin",
+        "Hard Rock"
+      ]
+    },
+    {
+      "id": "soda-comfort",
+      "name": "Soda Stereo - Comfort y Musica Para Volar",
+      "description": "Vinilo doble con uno de los registros en vivo mas celebrados del rock en espanol. Una opcion fuerte para sumar clasicos latinoamericanos al catalogo.",
+      "price": 46500,
+      "image": "/img/vinilos/rock/soda-comfort-main.jpg",
+      "images": [
+        "/img/vinilos/rock/soda-comfort-main.jpg",
+        "/img/vinilos/rock/soda-comfort-back.jpg"
+      ],
+      "stock": 8,
+      "category": "Rock",
+      "quantity": 1,
+      "colores": [
+        "Negro doble",
+        "Azul transparente"
+      ],
+      "tags": [
+        "Vinilos",
+        "Rock",
+        "Soda Stereo",
+        "En Vivo"
+      ]
+    },
+    {
+      "id": "thriller",
+      "name": "Michael Jackson - Thriller",
+      "description": "Uno de los albums pop mas vendidos de la historia en una edicion remasterizada pensada para coleccion y reproduccion diaria. Excelente puerta de entrada para una batea pop.",
+      "price": 41000,
+      "image": "/img/vinilos/pop/thriller-main.jpg",
+      "images": [
+        "/img/vinilos/pop/thriller-main.jpg",
+        "/img/vinilos/pop/thriller-back.jpg"
+      ],
+      "stock": 16,
+      "category": "Pop",
+      "quantity": 1,
+      "colores": [
+        "Negro 180g",
+        "Blanco perlado"
+      ],
+      "tags": [
+        "Vinilos",
+        "Pop",
+        "Michael Jackson",
+        "80s"
+      ]
+    },
+    {
+      "id": "1989-taylor",
+      "name": "Taylor Swift - 1989",
+      "description": "Version en vinilo de uno de los discos clave del pop moderno. Presenta audio remasterizado y una edicion de color pensada para el publico coleccionista.",
+      "price": 53000,
+      "image": "/img/vinilos/pop/1989-main.jpg",
+      "images": [
+        "/img/vinilos/pop/1989-main.jpg",
+        "/img/vinilos/pop/1989-back.jpg"
+      ],
+      "stock": 12,
+      "category": "Pop",
+      "quantity": 1,
+      "colores": [
+        "Celeste",
+        "Rosa pastel"
+      ],
+      "tags": [
+        "Vinilos",
+        "Pop",
+        "Taylor Swift",
+        "Synth Pop"
+      ]
+    },
+    {
+      "id": "future-nostalgia",
+      "name": "Dua Lipa - Future Nostalgia",
+      "description": "Edicion moderna con sonido potente, ideal para una tienda que quiera mostrar vinilos pop actuales junto a clasicos contemporaneos del genero.",
+      "price": 44000,
+      "image": "/img/vinilos/pop/future-nostalgia-main.jpg",
+      "images": [
+        "/img/vinilos/pop/future-nostalgia-main.jpg",
+        "/img/vinilos/pop/future-nostalgia-back.jpg"
+      ],
+      "stock": 11,
+      "category": "Pop",
+      "quantity": 1,
+      "colores": [
+        "Negro 180g",
+        "Amarillo neon"
+      ],
+      "tags": [
+        "Vinilos",
+        "Pop",
+        "Dua Lipa",
+        "Dance Pop"
+      ]
+    },
+    {
+      "id": "vivaldi-seasons",
+      "name": "Vivaldi - Las Cuatro Estaciones",
+      "description": "Registro orquestal clasico en una presentacion elegante para amantes de la musica academica. Perfecto para la seccion de vinilos clasicos del catalogo.",
+      "price": 36000,
+      "image": "/img/vinilos/clasicos/vivaldi-main.jpg",
+      "images": [
+        "/img/vinilos/clasicos/vivaldi-main.jpg",
+        "/img/vinilos/clasicos/vivaldi-back.jpg"
+      ],
+      "stock": 9,
+      "category": "Clasicos",
+      "quantity": 1,
+      "colores": [
+        "Negro 180g",
+        "Verde esmeralda"
+      ],
+      "tags": [
+        "Vinilos",
+        "Clasicos",
+        "Vivaldi",
+        "Barroco"
+      ]
+    },
+    {
+      "id": "beethoven-nine",
+      "name": "Beethoven - Sinfonia No. 9",
+      "description": "Edicion doble con interpretacion sinfonica de referencia. Aporta una opcion solida para quienes buscan obras emblematicas del repertorio clasico en formato vinilo.",
+      "price": 47000,
+      "image": "/img/vinilos/clasicos/beethoven-nine-main.jpg",
+      "images": [
+        "/img/vinilos/clasicos/beethoven-nine-main.jpg",
+        "/img/vinilos/clasicos/beethoven-nine-back.jpg"
+      ],
+      "stock": 7,
+      "category": "Clasicos",
+      "quantity": 1,
+      "colores": [
+        "Negro doble",
+        "Plateado"
+      ],
+      "tags": [
+        "Vinilos",
+        "Clasicos",
+        "Beethoven",
+        "Sinfonico"
+      ]
+    },
+    {
+      "id": "mozart-requiem",
+      "name": "Mozart - Requiem",
+      "description": "Una obra esencial del repertorio coral y sinfonico en vinilo de alta calidad. Funciona muy bien como producto de nicho dentro de la categoria clasica.",
+      "price": 38500,
+      "image": "/img/vinilos/clasicos/mozart-requiem-main.jpg",
+      "images": [
+        "/img/vinilos/clasicos/mozart-requiem-main.jpg",
+        "/img/vinilos/clasicos/mozart-requiem-back.jpg"
+      ],
+      "stock": 6,
+      "category": "Clasicos",
+      "quantity": 1,
+      "colores": [
+        "Negro 180g",
+        "Rojo vino"
+      ],
+      "tags": [
+        "Vinilos",
+        "Clasicos",
+        "Mozart",
+        "Coral"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "email": "test@haversack.com",
+      "password": "test123",
+      "nombre": "Test",
+      "apellido": "User",
+      "usuario": "testuser",
+      "name": "Test User",
+      "address": "Test Address",
+      "phone": "+54 11 0000-0000",
+      "role": "USER"
+    },
+    {
+      "id": "2",
+      "email": "admin@haversack.com",
+      "password": "admin123",
+      "nombre": "Admin",
+      "apellido": "User",
+      "usuario": "admin",
+      "name": "Admin User",
+      "address": "Admin Address",
+      "phone": "+54 11 0000-0000",
+      "role": "ADMIN"
+    },
+    {
+      "id": "3",
+      "email": "superadmin@haversack.com",
+      "password": "superadmin123",
+      "nombre": "Super",
+      "apellido": "Admin",
+      "usuario": "superadmin",
+      "name": "Super Admin",
+      "address": "Super Admin Address",
+      "phone": "+54 11 1111-1111",
+      "role": "SUPERADMIN"
+    },
+    {
+      "id": "4Jdlb7m",
+      "email": "juan@example.com",
+      "password": "juan123",
+      "nombre": "Juan",
+      "apellido": "Test",
+      "usuario": "juantest",
+      "name": "Juan Test",
+      "address": "",
+      "phone": "juan@example.com",
+      "role": "USER"
+    }
+  ],
+  "cart": [],
+  "orders": [
+    {
+      "nombre": "Felipe",
+      "apellido": "Galli",
+      "email": "felipegall1.fg@gmail.com",
+      "telefono": "01151381794",
+      "productos": [
+        {
+          "id": "future-nostalgia",
+          "name": "Dua Lipa - Future Nostalgia",
+          "cantidad": 1,
+          "precio": 44000
+        }
+      ],
+      "total": 44000,
+      "fecha": "2025-09-17T14:24:58.854Z",
+      "id": 1
+    },
+    {
+      "nombre": "Ana",
+      "apellido": "Perez",
+      "email": "ana@test.com",
+      "telefono": "2901902012",
+      "productos": [
+        {
+          "id": "dark-side-moon",
+          "name": "Pink Floyd - The Dark Side of the Moon",
+          "cantidad": 2,
+          "precio": 42000
+        }
+      ],
+      "total": 84000,
+      "fecha": "2025-09-17T15:17:15.834Z",
+      "id": 2
+    },
+    {
+      "nombre": "Luis",
+      "apellido": "Martinez",
+      "email": "luis@test.com",
+      "telefono": "123455678",
+      "productos": [
+        {
+          "id": "beethoven-nine",
+          "name": "Beethoven - Sinfonia No. 9",
+          "cantidad": 1,
+          "precio": 47000
+        }
+      ],
+      "total": 47000,
+      "fecha": "2025-09-17T15:39:20.431Z",
+      "id": 3
+    }
+  ]
+}
